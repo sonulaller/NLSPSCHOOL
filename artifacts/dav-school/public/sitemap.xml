@@ -1,67 +1,67 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://www.nlspschool.example.com/</loc>
+    <loc>https://dav-school.vercel.app/</loc>
     <lastmod>2026-09-08</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://www.nlspschool.example.com/about</loc>
+    <loc>https://dav-school.vercel.app/about</loc>
     <lastmod>2026-09-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.nlspschool.example.com/teachers</loc>
+    <loc>https://dav-school.vercel.app/teachers</loc>
     <lastmod>2026-09-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.nlspschool.example.com/smc-members</loc>
+    <loc>https://dav-school.vercel.app/smc-members</loc>
     <lastmod>2026-09-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.nlspschool.example.com/facilities</loc>
+    <loc>https://dav-school.vercel.app/facilities</loc>
     <lastmod>2026-09-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.nlspschool.example.com/gallery</loc>
+    <loc>https://dav-school.vercel.app/gallery</loc>
     <lastmod>2026-09-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.nlspschool.example.com/admissions</loc>
+    <loc>https://dav-school.vercel.app/admissions</loc>
     <lastmod>2026-09-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.nlspschool.example.com/contact</loc>
+    <loc>https://dav-school.vercel.app/contact</loc>
     <lastmod>2026-09-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.nlspschool.example.com/notice-board</loc>
+    <loc>https://dav-school.vercel.app/notice-board</loc>
     <lastmod>2026-09-08</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.nlspschool.example.com/fee-structure</loc>
+    <loc>https://dav-school.vercel.app/fee-structure</loc>
     <lastmod>2026-09-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.nlspschool.example.com/academics</loc>
+    <loc>https://dav-school.vercel.app/academics</loc>
     <lastmod>2026-09-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>

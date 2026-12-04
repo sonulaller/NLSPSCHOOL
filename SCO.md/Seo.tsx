@@ -1,6 +1,6 @@
 import { useEffect } from "react";
 
-const SITE_URL = "https://www.nlspschool.example.com";
+const SITE_URL = "https://dav-school.vercel.app";
 
 interface SeoProps {
   title: string;

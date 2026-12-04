@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.nlspschool.example.com/sitemap.xml
+Sitemap: https://dav-school.vercel.app/sitemap.xml

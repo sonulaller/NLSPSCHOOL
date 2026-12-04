@@ -17,11 +17,11 @@ export default function AdmissionsPage() {
           name: "Admissions at New Little Star Public School (NLSP School), Kasan",
           description:
             "Admissions open at New Little Star Public School (NLSP School), Kasan, District Kaithal, Haryana — registrations from Nursery to Class XII. Simple admission process: registration, assessment, interaction and enrollment.",
-          url: "https://www.nlspschool.example.com/admissions",
+          url: "https://dav-school.vercel.app/admissions",
           provider: {
             "@type": "School",
             name: "New Little Star Public School",
-            url: "https://www.nlspschool.example.com",
+            url: "https://dav-school.vercel.app",
           },
           areaServed: {
             "@type": "City",
